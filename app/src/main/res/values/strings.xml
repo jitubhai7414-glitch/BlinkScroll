@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">BlinkScroll</string>
+    <string name="accessibility_service_description">Allows BlinkScroll to swipe up, swipe down, or tap to pause reels using eye gestures.</string>
+</resources>
